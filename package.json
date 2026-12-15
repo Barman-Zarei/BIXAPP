@@ -1,0 +1,17 @@
+{
+  "name": "bixapp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && wrangler dev",
+    "test": "node build.mjs && node --test --test-concurrency=2 \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "jsdom": "^26.0.0",
+    "puppeteer-core": "^26.1.0",
+    "wrangler": "^4.0.0"
+  }
+}
