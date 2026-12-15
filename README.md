@@ -1,12 +1,12 @@
-<div align="center">BIXAPP
+<div align="center"># BIXAPP
 
-One App. Six Tabs. Endless Possibilities.
+**One App. Six Tabs. Endless Possibilities.**
 
-A Persian-first, RTL super app powered by Cloudflare Workers.
+**A Persian-first, RTL super app powered by Cloudflare Workers.**
 
-Messaging, social networking, mini-apps, Brokipedia, and Brok — all in one unified application.
+**Messaging, social networking, mini-apps, Brokipedia, and Brok — all in one unified application.**
 
-"Features" (#-features) · "Architecture" (#-architecture) · "Deployment" (#-deployment) · "Development" (#-development) · "Security" (#-security)
+**"Features" (#-features) · "Architecture" (#-architecture) · "Deployment" (#-deployment) · "Development" (#-development) · "Security" (#-security)**
 
 "Status" (https://img.shields.io/badge/status-in%20development-orange)
 "Platform" (https://img.shields.io/badge/platform-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
