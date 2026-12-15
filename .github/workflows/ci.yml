@@ -1,14 +1,32 @@
 name: CI
+
 on: [push, pull_request]
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
+        with:
+          node-version: 22
+          cache: npm
+
       - run: npm ci
+
       - run: npm run build
+
       - name: worker.js must be committed and up to date
         run: git diff --exit-code worker.js || (echo "Run 'npm run build' and commit worker.js" && exit 1)
+
+      # The browser tests write screenshots to /tmp/shots and upload /tmp/t.png.
+      # Neither exists on a fresh runner, so create them before running the tests.
+      - name: Prepare browser test fixtures
+        run: |
+          mkdir -p /tmp/shots
+          echo 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==' | base64 -d > /tmp/t.png
+          file /tmp/t.png
+
       - run: npm test
