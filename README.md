@@ -1,4 +1,4 @@
-<div align="center"># BIXAPP
+# <div align="center"> BIXAPP
 
 **One App. Six Tabs. Endless Possibilities.**
 
