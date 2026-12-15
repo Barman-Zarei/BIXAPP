@@ -1,73 +1,88 @@
-BIXAPP
+# BIXAPP
 
-<div align="center">One App. Six Tabs. Endless Possibilities.
+**One App. Six Tabs. Endless Possibilities.**
 
-A Persian-first, RTL super app powered by Cloudflare Workers.
+**A Persian-first, RTL super app powered by Cloudflare Workers.**
 
-Messaging, social networking, mini apps, Brokipedia, and Brok — bringing multiple digital experiences together in one unified application.
+**BIXAPP brings messaging, social networking, mini apps, Brokipedia, and Brok together in one unified application.**
 
-"Features" (#-features) · "Architecture" (#️-architecture) · "Deployment" (#️-deployment) · "Configuration" (#️-configuration) · "Development" (#️-development) · "Security" (#-security)
+---
 
-"Status" (https://img.shields.io/badge/status-in%20development-orange)
-"Platform" (https://img.shields.io/badge/platform-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
-"Database" (https://img.shields.io/badge/database-Cloudflare%20D1-blue)
-"Frontend" (https://img.shields.io/badge/frontend-Vanilla%20JavaScript-yellow?logo=javascript)
-"Language" (https://img.shields.io/badge/language-Persian%20%7C%20RTL-green)
+Table of Contents
 
-</div>---
+- "Overview" (#overview)
+- "Features" (#features)
+  - "Messaging" (#messaging)
+  - "Social Networking" (#social-networking)
+  - "Mini Apps" (#mini-apps)
+  - "Account and Authentication" (#account-and-authentication)
+  - "Integrated Services" (#integrated-services)
+- "Architecture" (#architecture)
+- "Project Structure" (#project-structure)
+- "Deployment" (#deployment)
+- "Configuration" (#configuration)
+- "Development" (#development)
+- "Security" (#security)
+- "Known Limitations" (#known-limitations)
+- "License" (#license)
 
-🚀 Overview
+---
 
-BIXAPP is a Persian-first super application designed to bring messaging, social networking, mini applications, and AI-powered services together in a single, unified platform.
+Overview
 
-Built on Cloudflare Workers, BIXAPP combines its backend and frontend into a single deployable "worker.js" artifact, providing a lightweight serverless deployment model.
+BIXAPP is a Persian-first super application designed to bring multiple digital experiences together in a single platform.
 
-The application features six dedicated bottom-navigation sections, offering users access to:
+It combines a messaging system, social networking features, an extensible mini-app ecosystem, and integrated access to Brokipedia and Brok.
 
-- Messaging — Private conversations, groups, and channels.
-- Social — Posts, stories, short-form videos, and content discovery.
-- Mini Apps — An extensible ecosystem of integrated applications.
-- Brokipedia — Direct access to the Brokipedia platform.
-- Brok — Direct access to the Brok AI platform.
-- Settings — Account management, privacy, and application preferences.
+Built on Cloudflare Workers, BIXAPP bundles its backend and frontend into a single deployable "worker.js" file, providing a lightweight serverless deployment model.
+
+The application features six dedicated bottom-navigation sections:
+
+Section| Description
+Messaging| Private conversations, groups, and channels.
+Social| Posts, stories, short-form videos, and content discovery.
+Mini Apps| An extensible ecosystem of integrated applications.
+Brokipedia| Integrated access to the Brokipedia platform.
+Brok| Integrated access to the Brok AI platform.
+Settings| Account management, privacy, and application preferences.
 
 Core Design Principles
 
 - Unified Experience: Six dedicated sections accessible through a consistent bottom-navigation interface.
 - Lightweight Deployment: Backend and frontend bundled into a single Cloudflare Worker.
-- Serverless Infrastructure: Cloudflare Workers and D1 provide the core application infrastructure.
-- Persian-First Interface: Native right-to-left (RTL) layout and Persian-language support.
-- Extensibility: A mini-app ecosystem built around application permissions and isolation.
-- Security by Design: Strict Content Security Policy (CSP), sandboxed execution, input validation, and controlled application capabilities.
+- Serverless Architecture: Powered by Cloudflare Workers and D1.
+- Persian-First Design: Native right-to-left (RTL) interface support.
+- Extensibility: A permission-based mini-app ecosystem.
+- Security: Strict Content Security Policy (CSP), isolated execution environments, and validated user input.
 
 ---
 
-✨ Features
+Features
 
-💬 Messaging
+Messaging
 
-A feature-rich messaging system supporting private conversations, groups, and channels.
+A comprehensive messaging experience supporting private conversations, groups, and channels.
 
 Conversations and Channels
 
 - Private one-to-one conversations.
-- Group conversations.
+- Group chats.
 - Public and private channels.
 - Channel invitation links.
 - Channel comments and statistics.
 
 Message Management
 
-- Reply to messages.
-- Edit and delete messages.
-- Forward messages.
-- React to messages.
-- Pin important messages.
-- Search messages.
-- Schedule messages.
-- Send disappearing messages.
+- Replying to messages.
+- Editing and deleting messages.
+- Forwarding messages.
+- Message reactions.
+- Message pinning.
+- Message search.
+- Scheduled messages.
+- Disappearing messages.
 
-Additional Messaging Features
+Additional Features
 
 - Chat folders.
 - Stickers.
@@ -80,11 +95,11 @@ Voice and Video Communication
 
 - One-to-one voice calls.
 - One-to-one video calls.
-- WebRTC-based real-time communication.
+- WebRTC-based communication.
 
-🌐 Social Networking
+Social Networking
 
-A built-in social experience for sharing content and discovering other users.
+A built-in social platform for sharing content and discovering other users.
 
 - Posts: Publish image posts and multi-image carousels.
 - Reels: Share short-form video content.
@@ -96,21 +111,21 @@ A built-in social experience for sharing content and discovering other users.
 - Notifications: Receive activity notifications.
 - Private Accounts: Control profile visibility.
 
-🧩 Mini Apps
+Mini Apps
 
-An extensible mini-app ecosystem designed to support third-party applications within BIXAPP.
+An extensible ecosystem for third-party applications within BIXAPP.
 
 - Integrated mini-app marketplace.
 - Isolated mini-app execution.
 - Dedicated Software Development Kit (SDK).
 - Permission-based application capabilities.
 - Application ratings.
-- Developer application publishing.
+- Developer publishing capabilities.
 - Administrative review and approval.
 
-🔐 Account and Authentication
+Account and Authentication
 
-Account management and authentication features include:
+Account management and security features include:
 
 - Jamil OAuth 2.0 authentication with PKCE.
 - Password-based registration and login when OAuth is not configured.
@@ -120,11 +135,11 @@ Account management and authentication features include:
 - Personal data export.
 - Account deletion.
 
-«Authentication behavior: When Jamil OAuth is configured, password-based registration is disabled.»
+Authentication behavior: When Jamil OAuth is configured, password-based registration is disabled.
 
-🤖 Integrated Services
+Integrated Services
 
-BIXAPP provides dedicated application sections for two integrated platforms:
+BIXAPP provides two dedicated application sections:
 
 Service| Description
 Brokipedia| Integrated access to the Brokipedia platform.
@@ -134,9 +149,9 @@ Both services are accessible through independent sections within the application
 
 ---
 
-🏗️ Architecture
+Architecture
 
-BIXAPP follows a lightweight, serverless architecture built around Cloudflare infrastructure.
+BIXAPP uses a lightweight serverless architecture built around Cloudflare infrastructure.
 
 System Overview
 
@@ -183,11 +198,11 @@ WebSockets are not currently implemented.
 
 Frontend Security
 
-The frontend uses a strict Content Security Policy (CSP) and avoids inline JavaScript and CSS.
+The frontend uses a strict Content Security Policy (CSP) without inline JavaScript or CSS.
 
 ---
 
-📁 Project Structure
+Project Structure
 
 BIXAPP/
 │
@@ -227,29 +242,28 @@ BIXAPP/
 
 Build Architecture
 
-Path| Purpose
+Path| Description
 "src/"| Backend application modules.
 "client/"| Frontend modules and assets.
 "tests/"| Integration and real-browser tests.
-"build.mjs"| Bundles the source code into the deployment artifact.
-"worker.js"| Generated, deployable application bundle.
+"build.mjs"| Bundles the source code into "worker.js".
+"worker.js"| Generated deployment artifact.
 "wrangler.jsonc"| Cloudflare Worker configuration.
-"package.json"| Dependencies and project scripts.
+"package.json"| Project dependencies and scripts.
 
 The build process combines the backend and frontend source files into a single "worker.js" file.
 
-Important: "worker.js" is the generated deployment artifact and must be committed to the repository. Source changes should be made in "src/" or "client/", not directly in the generated bundle.
+Important: "worker.js" is the final deployment artifact and must be committed to the repository. Make source changes in "src/" or "client/" rather than editing the generated bundle directly.
 
 ---
 
-☁️ Deployment
+Deployment
 
 BIXAPP supports two deployment methods.
 
 Method 1: Cloudflare Dashboard
 
-<details>
-<summary><strong>Step-by-step deployment instructions</strong></summary>1. Open the "Cloudflare Dashboard" (https://dash.cloudflare.com/).
+1. Open the "Cloudflare Dashboard" (https://dash.cloudflare.com/).
 
 2. Navigate to Workers & Pages.
 
@@ -259,7 +273,7 @@ Method 1: Cloudflare Dashboard
 
 4. Create a new Worker using the Hello World template.
 
-5. Open the Worker editor by selecting Edit Code.
+5. Open Edit Code.
 
 6. Replace the default code with the complete contents of "worker.js".
 
@@ -267,7 +281,7 @@ Method 1: Cloudflare Dashboard
 
 8. Navigate to Settings → Bindings.
 
-9. Add a D1 database binding with the following configuration:
+9. Add a D1 database binding using the following configuration:
    
    Setting| Value
    Variable name| "DB"
@@ -277,13 +291,13 @@ Method 1: Cloudflare Dashboard
 
 Your Worker is now configured to access the D1 database.
 
-</details>Method 2: GitHub Repository Integration
+Method 2: GitHub Repository Integration
 
 1. Open Workers & Pages in the Cloudflare Dashboard.
 
 2. Select Create → Import a repository.
 
-3. Connect your GitHub account and select the BIXAPP repository.
+3. Connect your GitHub account and select the "BIXAPP repository" (https://github.com/Barman-Zarei/BIXAPP).
 
 4. Configure the build settings:
    
@@ -307,19 +321,19 @@ Database tables are automatically created when the application receives its firs
 
 ---
 
-⚙️ Configuration
+Configuration
 
 Configure environment variables, bindings, and secrets through:
 
 Cloudflare Dashboard → Workers & Pages → Your Worker → Settings → Variables and Secrets
 
-1. Jamil OAuth Configuration
+Jamil OAuth Configuration
 
 Configure the following variables to enable Jamil OAuth authentication.
 
 Variable| Description
 "JAMIL_CLIENT_ID"| OAuth client ID.
-"JAMIL_CLIENT_SECRET"| OAuth client secret. Must be stored as a Secret.
+"JAMIL_CLIENT_SECRET"| OAuth client secret. Store as a Secret.
 "JAMIL_AUTH_URL"| Authorization endpoint.
 "JAMIL_TOKEN_URL"| Token endpoint.
 "JAMIL_USERINFO_URL"| User information endpoint.
@@ -340,56 +354,58 @@ https://<worker>.<subdomain>.workers.dev/api/auth/jamil/callback
 
 Replace the placeholders with your actual Worker hostname and Cloudflare subdomain.
 
-«When Jamil OAuth is configured, password-based registration is disabled.»
+When Jamil OAuth is configured, password-based registration is disabled.
 
-2. Media Storage (Cloudflare R2)
+Media Storage
 
 Cloudflare R2 is optional and can be configured for larger media uploads.
 
 Setting| Value
 Binding name| "MEDIA"
-Storage service| Cloudflare R2
-Maximum upload size| 50 MB
+Storage| Cloudflare R2
+Maximum file size| 50 MB
 
 Without an R2 binding, the default upload limit is 8 MB.
 
-3. WebRTC TURN Configuration
+WebRTC TURN Configuration
 
-For voice and video calls across NAT-restricted networks, configure either Cloudflare TURN credentials or a custom TURN server.
+For calls across NAT-restricted networks, configure either Cloudflare TURN credentials or a custom TURN server.
 
-Option A — Cloudflare TURN
+Option A: Cloudflare TURN
 
 Variable| Description
 "TURN_KEY_ID"| TURN key ID.
-"TURN_KEY_API_TOKEN"| TURN API token. Must be stored as a Secret.
+"TURN_KEY_API_TOKEN"| TURN API token. Store as a Secret.
 
-Option B — Custom TURN Server
+Option B: Custom TURN Server
 
 Variable| Description
 "TURN_URLS"| TURN server URLs.
 "TURN_USERNAME"| TURN username.
 "TURN_CREDENTIAL"| TURN credential.
 
-4. Administrative Access
+Administrative Access
 
 Variable| Description
-"ADMIN_USERNAMES"| Comma-separated list of administrator usernames.
+"ADMIN_USERNAMES"| Comma-separated administrator usernames.
 
 Administrators can access the management panel and review submitted mini-apps.
 
-5. Integrated Services
+Integrated Services
 
 Variable| Description
 "BROKIPEDIA_URL"| Brokipedia application URL.
 "BROK_URL"| Brok application URL.
 
-🔒 Secrets and Credentials
+Security Notice
 
-«Security notice: Never commit API keys, passwords, OAuth secrets, TURN credentials, or other sensitive values to the repository. Store confidential configuration values using Cloudflare Secrets.»
+Never commit API keys, passwords, OAuth secrets, TURN credentials, or other sensitive values to the repository.
+
+Always store confidential values using Cloudflare Secrets.
 
 ---
 
-🛠️ Development
+Development
 
 Requirements
 
@@ -401,10 +417,10 @@ Installation
 
 Clone the repository:
 
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/Barman-Zarei/BIXAPP.git
 cd BIXAPP
 
-Install project dependencies:
+Install dependencies:
 
 npm install
 
@@ -416,15 +432,15 @@ npm run dev
 
 This command builds the application and starts a local development server using local D1 storage.
 
-Building the Application
+Building
 
 After modifying files in "src/" or "client/", regenerate the deployment artifact:
 
 npm run build
 
-This command rebuilds "worker.js" from the source files.
+This regenerates "worker.js".
 
-«Important: Do not manually edit "worker.js". Make changes in the source directories and regenerate the bundle using the build command.»
+Important: Do not manually edit "worker.js". Make changes in the source directories and regenerate the bundle using the build command.
 
 Running Tests
 
@@ -432,21 +448,21 @@ Execute the complete test suite:
 
 npm test
 
-The test suite includes:
+The test suite uses:
 
-- Real "workerd" runtime testing.
+- Real "workerd" runtime.
 - Local D1 and R2 environments.
 - Real Chromium browser testing.
 - WebRTC call tests.
 - Audio recording tests.
-- Content Security Policy (CSP) verification.
+- CSP verification.
 - Mini-app sandbox isolation tests.
 
 The complete test suite may take several minutes to finish.
 
 Committing Changes
 
-The generated "worker.js" file must also be committed to the repository.
+The generated "worker.js" must also be committed.
 
 git add -A
 git commit -m "Update BIXAPP"
@@ -454,59 +470,60 @@ git push
 
 Continuous Integration
 
-BIXAPP includes a GitHub Actions workflow located at:
+GitHub Actions CI is configured in:
 
-.github/workflows/ci.yml
+".github/workflows/ci.yml"
 
 The workflow verifies that:
 
-- The generated "worker.js" is up to date.
-- The deployment artifact is committed to the repository.
-- Automated tests complete successfully.
+- "worker.js" is up to date.
+- The generated deployment artifact is committed.
+- Automated tests pass.
 
 Database Schema Changes
 
 When adding a new database table or column:
 
 1. Update "src/schema.js".
-2. Add the corresponding migration to "MIGRATIONS" for existing databases.
+2. Add a corresponding entry to "MIGRATIONS" for existing databases.
 3. Increment "SCHEMA_VERSION".
 
-This ensures that existing deployments can receive database schema updates.
+This ensures that existing deployments can receive database updates.
 
 ---
 
-🔒 Security
+Security
 
 Security is an important part of BIXAPP's architecture.
 
 Implemented Security Measures
 
-- Password Security: Password hashing using PBKDF2.
+- Password Hashing: Password hashing using PBKDF2.
 - Input Validation: Validation of incoming user input.
-- Safe Rendering: User-provided text is rendered using "textContent".
-- Upload Validation: File uploads are validated using file type and content.
-- Rate Limiting: Request rate limiting to help prevent abuse.
-- Content Security Policy: Strict CSP configuration.
+- Safe Text Rendering: User-provided text is rendered using "textContent".
+- File Upload Validation: Uploads are validated based on file type and content.
+- Rate Limiting: Request rate limiting.
+- Strict CSP: Content Security Policy enforcement.
 - Mini-App Isolation: Mini apps execute inside sandboxed iframes.
 - Network Restrictions: Mini apps have no direct network access.
-- Controlled Communication: Mini-app communication is handled through a permission-controlled "postMessage" bridge.
+- Controlled Communication: Mini-app communication uses a permission-controlled "postMessage" bridge.
 - User Authorization: Explicit user authorization is required for mini-app capabilities.
 
 End-to-End Encryption Status
 
-<blockquote>
-<strong>Important:</strong> BIXAPP does not currently implement End-to-End Encryption (E2EE).Messages are therefore not protected by end-to-end encryption. This limitation should be considered when evaluating the application's privacy and security properties.
+Important: BIXAPP does not currently implement End-to-End Encryption (E2EE).
 
-</blockquote>Reporting Security Vulnerabilities
+This means messages are not protected by end-to-end encryption. This limitation should be considered when evaluating the application's privacy and security properties.
 
-If you discover a security vulnerability, please report it through a private issue or by contacting the repository owner directly.
+Reporting Security Vulnerabilities
 
-Please avoid publicly disclosing sensitive vulnerability details before they can be reviewed.
+Please report security vulnerabilities through a private issue or by contacting the repository owner directly.
+
+Avoid publicly disclosing sensitive vulnerability details.
 
 ---
 
-⚠️ Known Limitations
+Known Limitations
 
 BIXAPP is currently subject to the following technical limitations:
 
@@ -519,13 +536,13 @@ TURN Integration| Real TURN API integration has only been tested using mock serv
 iOS Compatibility| iOS Safari has not yet been tested.
 Message Encryption| End-to-End Encryption (E2EE) is not currently implemented.
 
-These limitations reflect the current implementation and should be considered when evaluating BIXAPP's capabilities.
+These limitations should be considered when evaluating the application's current capabilities.
 
 ---
 
-📜 License
+License
 
-The licensing terms for BIXAPP are determined by the project owner.
+The project owner determines the licensing terms for BIXAPP.
 
 A "LICENSE" file must be added to the repository to specify the applicable license.
 
@@ -537,10 +554,6 @@ Until a license is added, the project's licensing terms should be considered uns
 
 One App. Six Tabs. Endless Possibilities.
 
-A unified digital experience built with JavaScript and powered by Cloudflare Workers.
-
----
-
-Built for a more connected digital experience.
+Built with JavaScript and powered by Cloudflare Workers.
 
 </div>
